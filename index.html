@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GlowUp</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>✨ GlowUp</h1>
+    <p>Your Self-Care & Productivity Companion</p>
+  </header>
+
+  <section class="hero">
+    <h2>Become Your Best Self 🌸</h2>
+    <p>Track habits, hydration and positivity everyday.</p>
+  </section>
+
+  <section class="tracker">
+
+    <div class="card">
+      <h3>💧 Water Intake</h3>
+      <p id="waterCount">0 Glasses</p>
+
+      <button onclick="addWater()">
+        Drink Water
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>📝 Daily Habits</h3>
+
+      <input
+        type="text"
+        id="habitInput"
+        placeholder="Enter a habit"
+      >
+
+      <button onclick="addHabit()">
+        Add Habit
+      </button>
+
+      <ul id="habitList"></ul>
+    </div>
+
+    <div class="card">
+      <h3>🌈 Motivation</h3>
+
+      <p id="quote">
+        “Small progress is still progress.”
+      </p>
+
+      <button onclick="newQuote()">
+        New Quote
+      </button>
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
